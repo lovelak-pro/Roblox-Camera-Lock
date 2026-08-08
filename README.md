@@ -4,6 +4,12 @@ Roblox Camera Lock Utility is a small Windows desktop tool that lets you toggle 
 
 The project includes the original Python source code and a ready-to-run Windows executable.
 
+## Showcase
+### Roblox in Focus
+![image](assets/img/1-preview-v1.0.0.png)
+### Roblox Not in Focus
+![image](assets/img/2-preview-v1.0.0.png)
+
 ## Features
 
 - Press `Ctrl` to toggle the right mouse button while Roblox is focused.
